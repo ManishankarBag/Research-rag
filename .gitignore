@@ -1,3 +1,4 @@
+
 # =========================
 # Python
 # =========================
@@ -6,23 +7,39 @@ __pycache__/
 *.pyo
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 
 # =========================
-# Conda / Virtual environments
+# Conda / Virtual Environments
 # =========================
 .conda/
 .venv/
 venv/
 env/
+ENV/
 
 # =========================
-# Secrets
+# Secrets and Environment Variables
 # =========================
 .env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Credential and private key files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*-service-account.json
 
 # =========================
-# Datasets
+# Datasets and Research PDFs
 # =========================
 # Actual research PDFs are tracked by DVC, not Git
 data/
@@ -32,11 +49,31 @@ data/
 # =========================
 chroma_db/
 chroma_test/
+chroma_db_backup/
+# =========================
+# SQLite / Chat History
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
 
 # =========================
 # MLflow
 # =========================
 mlruns/
+
+# =========================
+# DVC
+# =========================
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/credentials.toml
 
 # =========================
 # IDE
@@ -45,12 +82,23 @@ mlruns/
 .idea/
 
 # =========================
-# Logs
+# Logs and Temporary Files
 # =========================
 *.log
+*.tmp
+*.bak
+*.swp
 
 # =========================
 # OS
 # =========================
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# =========================
+# Build Artifacts
+# =========================
+build/
+dist/
+*.egg-info/

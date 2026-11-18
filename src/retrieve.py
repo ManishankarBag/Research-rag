@@ -2,8 +2,11 @@ import chromadb
 
 from sentence_transformers import SentenceTransformer
 
+from pathlib import Path
 
-CHROMA_PATH = "chroma_db"
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+CHROMA_PATH = str(BASE_DIR / "chroma_db")
 
 
 embedding_model = SentenceTransformer(

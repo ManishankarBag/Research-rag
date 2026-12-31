@@ -1,3 +1,4 @@
+from pathlib import Path
 # import os
 # import hashlib
 
@@ -8,7 +9,7 @@
 
 
 # PAPERS_DIR = "data/papers"
-# CHROMA_PATH = "chroma_db"
+# CHROMA_PATH = str(Path(__file__).resolve().parent.parent / "chroma_db")
 
 
 # # -----------------------------
@@ -241,7 +242,7 @@ from sentence_transformers import SentenceTransformer
 
 
 PAPERS_DIR = "data/papers"
-CHROMA_PATH = "chroma_db"
+CHROMA_PATH = str(Path(__file__).resolve().parent.parent / "chroma_db")
 
 EMBEDDING_MODEL_NAME = "BAAI/bge-small-en-v1.5"
 

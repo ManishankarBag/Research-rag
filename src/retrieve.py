@@ -19,9 +19,7 @@ client = chromadb.PersistentClient(
 )
 
 
-collection = client.get_collection(
-    name="research_papers"
-)
+collection = client.get_or_create_collection(name="research_papers")
 
 
 def retrieve_documents(
